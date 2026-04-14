@@ -3,12 +3,11 @@
 from sqlalchemy import create_engine
 from app.models import db
 
-# ❗️ 로컬 컴퓨터에서 프록시를 통해 접속하기 위한 최종 설정입니다.
-DB_USER = "final_user"
-DB_PASS = "Final_Password_123"
-DB_NAME = "meetingapp_db"
-DB_HOST = "127.0.0.1"
-DB_PORT = "5432"
+DB_USER = ""
+DB_PASS = ""
+DB_NAME = ""
+DB_HOST = ""
+DB_PORT = ""
 
 db_uri = f"postgresql+psycopg2://{DB_USER}:{DB_PASS}@{DB_HOST}:{DB_PORT}/{DB_NAME}"
 
